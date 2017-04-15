@@ -1,5 +1,3 @@
-# REST API
-
 URL: http://ip:port/IoTProvisioning/execute
 
 Body:  
