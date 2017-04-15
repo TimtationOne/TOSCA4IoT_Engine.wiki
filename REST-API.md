@@ -5,8 +5,8 @@ Body:
 	{
 		DeviceInfo:
 		{
-			IP:""
-			User:""
+			IP:"",
+			User:"",
 			Password:""
 		},
 		OperationSystem:"",
@@ -25,8 +25,8 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 	{
 		DeviceInfo:
 		{
-			IP:"192.168.1.1"
-			User:"pi"
+			IP:"192.168.1.1",
+			User:"pi",
 			Password:"raspberry"
 		},
 		OperationSystem:"Raspbian Lite",
@@ -43,8 +43,8 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 	{
 		DeviceInfo:
 		{
-			IP:"192.168.1.2"
-			User:"pi"
+			IP:"192.168.1.2",
+			User:"pi",
 			Password:"raspberry"
 		},
 		OperationSystem:"Raspbian Lite",
@@ -66,8 +66,8 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 	{  
 		DeviceInfo:
 		{
-			IP:"192.168.1.3"
-			User:"pi"
+			IP:"192.168.1.3",
+			User:"pi",
 			Password:"raspberry"
 		},
 		OperationSystem:"Raspbian with PIXEL",  
