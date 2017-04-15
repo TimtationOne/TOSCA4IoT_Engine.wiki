@@ -18,9 +18,9 @@ Body:
 
 The value for "OperationSystem" complies to the "os_name" value of <http://downloads.raspberrypi.org/os_list_v3.json>
 
-## Body OPCUA Server:
+## OPCUA Server Example Body:
 	{
-		DeviceAddress:"192.168.1.2",
+		DeviceAddress:"192.168.1.1",
 		OperationSystem:"Raspbian Lite",
 		Applications:
 		[
@@ -31,7 +31,7 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 		]
 	}
 
-## Body Weathersensor to OPCUA
+## Weathersensor to OPCUA Example Body
 	{
 		DeviceAddress:"192.168.1.2",
 		OperationSystem:"Raspbian Lite",
@@ -49,7 +49,7 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 	}
 
 
-## Body OPCUA Weathersensor Dashboard
+## OPCUA Weathersensor Dashboard Example Body
 	{  
 		DeviceAddress:"192.168.1.3",  
 		OperationSystem:"Raspbian with PIXEL",  
