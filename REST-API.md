@@ -16,6 +16,7 @@ Body:
 		]
 	}
 
+The value for "OperationSystem" complies to the "os_name" value of <http://downloads.raspberrypi.org/os_list_v3.json>
 
 ## Body OPCUA Server:
 	{
