@@ -3,7 +3,12 @@ URL: http://ip:port/IoTProvisioning/execute
 Body:  
 
 	{
-		DeviceAddress:"",
+		DeviceInfo:
+		{
+			IP:""
+			User:""
+			Password:""
+		},
 		OperationSystem:"",
 		Applications:
 		[
@@ -18,7 +23,12 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 
 # OPC UA Server Example Body:
 	{
-		DeviceAddress:"192.168.1.1",
+		DeviceInfo:
+		{
+			IP:"192.168.1.1"
+			User:"pi"
+			Password:"raspberry"
+		},
 		OperationSystem:"Raspbian Lite",
 		Applications:
 		[
@@ -31,7 +41,12 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 
 # Weathersensor to OPC UA Example Body
 	{
-		DeviceAddress:"192.168.1.2",
+		DeviceInfo:
+		{
+			IP:"192.168.1.2"
+			User:"pi"
+			Password:"raspberry"
+		},
 		OperationSystem:"Raspbian Lite",
 		Applications:
 		[
@@ -49,7 +64,12 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 
 # OPC UA Weathersensor Dashboard Example Body
 	{  
-		DeviceAddress:"192.168.1.3",  
+		DeviceInfo:
+		{
+			IP:"192.168.1.3"
+			User:"pi"
+			Password:"raspberry"
+		},
 		OperationSystem:"Raspbian with PIXEL",  
 		Applications:  
 		[
