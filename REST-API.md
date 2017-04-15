@@ -47,18 +47,18 @@ Body:
 
 
 ## Body OPCUA Weathersensor Dashboard
-`{`
-	`DeviceAddress:"192.168.1.3",`
-	`OperationSystem:"Raspbian with PIXEL",`
-	`Applications: `
-	`[`
-		`{`
-			`Application:"OPCUAClient",`
-			`ConfigParam:""`
-		`},`
-		`{`
-			`Application:"OPCUAWeatherDashboard",`
-			`ConfigParam:"opc.tcp://192.168.1.1:4840"`
-		`}`
-	`]`
-`}`
+`{
+	DeviceAddress:"192.168.1.3",
+	OperationSystem:"Raspbian with PIXEL",
+	Applications: 
+	[
+		{
+			Application:"OPCUAClient",
+			ConfigParam:""
+		},
+		{
+			Application:"OPCUAWeatherDashboard",
+			ConfigParam:"opc.tcp://192.168.1.1:4840"
+		}
+	]
+}`
