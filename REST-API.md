@@ -70,11 +70,11 @@ The value for "OperationSystem" complies to the "os_name" value of <http://downl
 			User:"pi",
 			Password:"raspberry"
 		},
-		OperationSystem:"Raspbian with PIXEL",  
+		OperationSystem:"Raspbian Lite",  
 		Applications:  
 		[
 			{
-				Application:"OPCUAClient",
+				Application:"Pixels",
 				ConfigParam:""
 			},
 			{
