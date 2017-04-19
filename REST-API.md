@@ -65,6 +65,7 @@ Example Bodies:
 	}
 
 # Ask for available CSARs
+Description: With this HTTP Request you get the avaible csar and the needed properties as JSON
 URL: http://host:port/tosca4iotengine/csar_list  
 Method: GET
 
