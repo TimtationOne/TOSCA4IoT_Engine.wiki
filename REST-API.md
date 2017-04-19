@@ -11,15 +11,15 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				TopApp:"OPCUAServerApp"
+				ConnectApp:"OPCUAServerApp"
 				IP:""
 			},
 			{
-				TopApp:"TISensorTag2OPCUAApp",
+				ConnectApp:"TISensorTag2OPCUAApp",
 				IP:""
 			},
 			{
-				TopApp:"OPCUAWeatherDashboardApp",
+				ConnectApp:"OPCUAWeatherDashboardApp",
 				IP:""
 			}
 		]
@@ -31,7 +31,7 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				TopApp:"OPCUAServerApp",
+				ConnectApp:"OPCUAServerApp",
 				IP:"",
 				OPCUA_IP:""
 			}
@@ -44,7 +44,7 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				TopApp:"OPCUAWeatherDashboardApp"
+				ConnectApp:"OPCUAWeatherDashboardApp"
 				IP:"",
 				OPCUA_IP:""
 			}
@@ -57,7 +57,7 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				TopApp:"TISensorTag2OPCUAApp",
+				ConnectApp:"TISensorTag2OPCUAApp",
 				IP:"",
 				OPCUA_IP:""
 			}
@@ -80,15 +80,15 @@ Example Response:
 				Properties:  
 				[
 					{
-						TopApp:"OPCUAServerApp"
+						ConnectApp:"OPCUAServerApp"
 						IP:""
 					},
 					{
-						TopApp:"TISensorTag2OPCUAApp",
+						ConnectApp:"TISensorTag2OPCUAApp",
 						IP:""
 					},
 					{
-						TopApp:"OPCUAWeatherDashboardApp",
+						ConnectApp:"OPCUAWeatherDashboardApp",
 						IP:""
 					}
 				]
@@ -98,7 +98,7 @@ Example Response:
 				Properties:  
 				[
 					{
-						TopApp:"OPCUAServerApp",
+						ConnectApp:"OPCUAServerApp",
 						IP:"",
 						OPCUA_IP:""
 					}
@@ -109,7 +109,7 @@ Example Response:
 				Properties:  
 				[
 					{
-						TopApp:"OPCUAWeatherDashboardApp"
+						ConnectApp:"OPCUAWeatherDashboardApp"
 						IP:"",
 						OPCUA_IP:""
 					}
@@ -120,7 +120,7 @@ Example Response:
 				Properties:  
 				[
 					{
-						TopApp:"TISensorTag2OPCUAApp",
+						ConnectApp:"TISensorTag2OPCUAApp",
 						IP:"",
 						OPCUA_IP:""
 					}
