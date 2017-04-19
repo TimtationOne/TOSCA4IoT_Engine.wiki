@@ -33,7 +33,7 @@ Example Bodies:
 			{
 				ConnectApp:"OPCUAServerApp",
 				IP:"",
-				OPCUA_IP:""
+				Target_IP:""
 			}
 		]
 	}
@@ -46,7 +46,7 @@ Example Bodies:
 			{
 				ConnectApp:"OPCUAWeatherDashboardApp"
 				IP:"",
-				OPCUA_IP:""
+				Target_IP:""
 			}
 		]
 	}
@@ -59,7 +59,7 @@ Example Bodies:
 			{
 				ConnectApp:"TISensorTag2OPCUAApp",
 				IP:"",
-				OPCUA_IP:""
+				Target_IP:""
 			}
 		]
 
@@ -100,7 +100,7 @@ Example Response:
 					{
 						ConnectApp:"OPCUAServerApp",
 						IP:"",
-						OPCUA_IP:""
+						Target_IP:""
 					}
 				]
 			},
@@ -111,7 +111,7 @@ Example Response:
 					{
 						ConnectApp:"OPCUAWeatherDashboardApp"
 						IP:"",
-						OPCUA_IP:""
+						Target_IP:""
 					}
 				]
 			},
@@ -122,7 +122,7 @@ Example Response:
 					{
 						ConnectApp:"TISensorTag2OPCUAApp",
 						IP:"",
-						OPCUA_IP:""
+						Target_IP:""
 					}
 				]
 			}
