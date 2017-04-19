@@ -1,85 +1,126 @@
-URL: http://ip:port/IoTProvisioning/execute
+# Execute CSAR Plan
+Description: To start the provisioning of a csar you have to send the name of a available csar and the related properties to the TOSCA4IoT Engine. The ConnectApp is mandatory if you use multiple devices in the csar where the applications (the ConnectApp) are connceted to each others via a "Connects_To" relationship type. It helps the engine distinguish which properties are related to which device stack.
+   
+URL: http://host:port/tosca4iotengine/startProvisioning  
+Method: POST
 
-Body:  
+Example Bodies:
 
-	{
-		DeviceInfo:
-		{
-			IP:"",
-			User:"",
-			Password:""
-		},
-		OperationSystem:"",
-		Applications:
-		[
-			{
-				Application:"",
-				ConfigParam:""
-			}
-		]
-	}
-
-The value for "OperationSystem" complies to the "os_name" value of <http://downloads.raspberrypi.org/os_list_v3.json>
-
-# OPC UA Server Example Body:
-	{
-		DeviceInfo:
-		{
-			IP:"192.168.1.1",
-			User:"pi",
-			Password:"raspberry"
-		},
-		OperationSystem:"Raspbian Lite",
-		Applications:
-		[
-			{
-				Application:"OPCUAServer",
-				ConfigParam:""
-			}
-		]
-	}
-
-# Weathersensor to OPC UA Example Body
-	{
-		DeviceInfo:
-		{
-			IP:"192.168.1.2",
-			User:"pi",
-			Password:"raspberry"
-		},
-		OperationSystem:"Raspbian Lite",
-		Applications:
-		[
-			{
-				Application:"OPCUAClient",
-				ConfigParam:""
-			},
-			{
-				Application:"TISensorTag2OPCUA",
-				ConfigParam:"opc.tcp://192.168.1.1:4840"
-			}
-		]
-	}
-
-
-# OPC UA Weathersensor Dashboard Example Body
 	{  
-		DeviceInfo:
-		{
-			IP:"192.168.1.3",
-			User:"pi",
-			Password:"raspberry"
-		},
-		OperationSystem:"Raspbian Lite",  
-		Applications:  
+		CSAR:"Weatherstation",  
+		Properties:  
 		[
 			{
-				Application:"Pixels",
-				ConfigParam:""
+				TopApp:"OPCUAServerApp"
+				IP:""
 			},
 			{
-				Application:"OPCUAWeatherDashboard",
-				ConfigParam:"opc.tcp://192.168.1.1:4840"
+				TopApp:"TISensorTag2OPCUAApp",
+				IP:""
+			},
+			{
+				TopApp:"OPCUAWeatherDashboardApp",
+				IP:""
 			}
 		]
 	}
+
+	{  
+		CSAR:"OPCUAServer",  
+		Properties:  
+		[
+			{
+				TopApp:"OPCUAServerApp",
+				IP:"",
+				OPCUA_IP:""
+			}
+		]
+	}
+
+
+	{  
+		CSAR:"OPCUAWeatherDashboard",  
+		Properties:  
+		[
+			{
+				TopApp:"OPCUAWeatherDashboardApp"
+				IP:"",
+				OPCUA_IP:""
+			}
+		]
+	}
+
+
+	{  
+		CSAR:"TISensorTag2OPCUA",  
+		Properties:  
+		[
+			{
+				TopApp:"TISensorTag2OPCUAApp",
+				IP:"",
+				OPCUA_IP:""
+			}
+		]
+
+	}
+
+# Ask for available CSARs
+URL: http://host:port/tosca4iotengine/csar_list
+Method: GET
+
+Example Response:
+	csar_list:
+	[
+		{  
+			CSAR:"Weatherstation",  
+			Properties:  
+			[
+				{
+					TopApp:"OPCUAServerApp"
+					IP:""
+				},
+				{
+					TopApp:"TISensorTag2OPCUAApp",
+					IP:""
+				},
+				{
+					TopApp:"OPCUAWeatherDashboardApp",
+					IP:""
+				}
+			]
+		},
+		{  
+			CSAR:"OPCUAServer",  
+			Properties:  
+			[
+				{
+					TopApp:"OPCUAServerApp",
+					IP:"",
+					OPCUA_IP:""
+				}
+			]
+		},
+		{  
+			CSAR:"OPCUAWeatherDashboard",  
+			Properties:  
+			[
+				{
+					TopApp:"OPCUAWeatherDashboardApp"
+					IP:"",
+					OPCUA_IP:""
+				}
+			]
+		},
+		{  
+			CSAR:"TISensorTag2OPCUA",  
+			Properties:  
+			[
+				{
+					TopApp:"TISensorTag2OPCUAApp",
+					IP:"",
+					OPCUA_IP:""
+				}
+			]
+		}
+	]
+
