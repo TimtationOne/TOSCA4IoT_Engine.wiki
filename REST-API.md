@@ -11,7 +11,7 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				ConnectApp:"OPCUAServerApp"
+				ConnectApp:"OPCUAServerApp",
 				IP:""
 			},
 			{
@@ -80,7 +80,7 @@ Example Response:
 				Properties:  
 				[
 					{
-						ConnectApp:"OPCUAServerApp"
+						ConnectApp:"OPCUAServerApp",
 						IP:""
 					},
 					{
