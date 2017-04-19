@@ -65,7 +65,7 @@ Example Bodies:
 	}
 
 # Ask for available CSARs
-URL: http://host:port/tosca4iotengine/csar_list 
+URL: http://host:port/tosca4iotengine/csar_list  
 Method: GET
 
 Example Response:
