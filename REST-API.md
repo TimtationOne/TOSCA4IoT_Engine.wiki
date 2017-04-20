@@ -44,7 +44,7 @@ Example Bodies:
 		Properties:  
 		[
 			{
-				ConnectApp:"OPCUAWeatherDashboardApp"
+				ConnectApp:"OPCUAWeatherDashboardApp",
 				IP:"",
 				Target_IP:""
 			}
@@ -109,7 +109,7 @@ Example Response:
 				Properties:  
 				[
 					{
-						ConnectApp:"OPCUAWeatherDashboardApp"
+						ConnectApp:"OPCUAWeatherDashboardApp",
 						IP:"",
 						Target_IP:""
 					}
