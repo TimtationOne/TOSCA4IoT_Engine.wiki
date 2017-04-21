@@ -73,59 +73,79 @@ Method: GET
 Example Response:
 
 	{
-		csar_list:
-		[
-			{  
-				CSAR:"Weatherstation",  
-				Properties:  
-				[
-					{
-						ConnectApp:"OPCUAServerApp",
-						IP:""
-					},
-					{
-						ConnectApp:"TISensorTag2OPCUAApp",
-						IP:""
-					},
-					{
-						ConnectApp:"OPCUAWeatherDashboardApp",
-						IP:""
+		"csar_list": [{
+				"CSAR": "OPCUAServer",
+				"Properties": [{
+						"ConnectApp": "Optional",
+						"HTTP_Protocol": "Optional",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"Rasp_Password": "Optional"
 					}
 				]
-			},
-			{  
-				CSAR:"OPCUAServer",  
-				Properties:  
-				[
-					{
-						ConnectApp:"OPCUAServerApp",
-						IP:"",
-						Target_IP:""
+			}, {
+				"CSAR": "OPCUAWeatherDashboard",
+				"Properties": [{
+						"ConnectApp": "Optional",
+						"HTTP_Protocol": "Optional",
+						"OPCUA_Port": "Optional",
+						"Target_IP": "Mandatory",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"OPCUA_Protocol": "Optional",
+						"Rasp_Password": "Optional"
 					}
 				]
-			},
-			{  
-				CSAR:"OPCUAWeatherDashboard",  
-				Properties:  
-				[
-					{
-						ConnectApp:"OPCUAWeatherDashboardApp",
-						IP:"",
-						Target_IP:""
+			}, {
+				"CSAR": "TISensorTag2OPCUA",
+				"Properties": [{
+						"ConnectApp": "Optional",
+						"HTTP_Protocol": "Optional",
+						"OPCUA_Port": "Optional",
+						"Target_IP": "Mandatory",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"OPCUA_Protocol": "Optional",
+						"Rasp_Password": "Optional"
 					}
 				]
-			},
-			{  
-				CSAR:"TISensorTag2OPCUA",  
-				Properties:  
-				[
-					{
-						ConnectApp:"TISensorTag2OPCUAApp",
-						IP:"",
-						Target_IP:""
+			}, {
+				"CSAR": "Weatherstation",
+				"Properties": [{
+						"ConnectApp": "OPCUAServerApp",
+						"HTTP_Protocol": "Optional",
+						"OPCUA_Port": "Optional",
+						"Target_IP": "Mandatory",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"OPCUA_Protocol": "Optional",
+						"Rasp_Password": "Optional"
+					}, {
+						"ConnectApp": "OPCUAWeatherDashboardApp",
+						"HTTP_Protocol": "Optional",
+						"OPCUA_Port": "Optional",
+						"Target_IP": "Mandatory",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"OPCUA_Protocol": "Optional",
+						"Rasp_Password": "Optional"
+					}, {
+						"ConnectApp": "TISensorTag2OPCUAApp",
+						"HTTP_Protocol": "Optional",
+						"OPCUA_Port": "Optional",
+						"Target_IP": "Mandatory",
+						"IP": "Mandatory",
+						"HTTP_Port": "Optional",
+						"Rasp_User": "Optional",
+						"OPCUA_Protocol": "Optional",
+						"Rasp_Password": "Optional"
 					}
 				]
 			}
 		]
 	}
-
