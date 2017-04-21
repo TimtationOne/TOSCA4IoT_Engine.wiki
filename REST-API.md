@@ -3,7 +3,7 @@ Description: With this HTTP Request you get the avaible csar and the needed prop
 Value Explanation:  
 - Optional: You don't have to send this key value pair for provisiong because there is a standard value already set in the service template
 - Mandatory: You have to set this value for provisioning
-- X: Use exactly this key value pair for provisioning requests  
+- X (e.g. OPCUAServerApp): Use exactly this key value pair for provisioning requests  
 URL: http://host:port/tosca4iotengine/csar_list  
 Method: GET
 
