@@ -1,0 +1,1 @@
+The TOSCA4IoT Engine currently only supports script and json artifacts.
