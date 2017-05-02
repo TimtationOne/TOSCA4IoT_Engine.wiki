@@ -7,4 +7,4 @@ After that create the following folder structures:
 When you have the deployed the tosca4iotengine.war (e.g. copy it to /opt/wildlfly/standalone/deployments) and started up the application server, the tosca4iot engine should be ready for use.
   
 For using the existing Service Templates you need to install a minimal image on the Raspberry Pi.  
-Please refer to [NOOBS4IoT](https://github.com/steilerDev/NOOBS4IoT) for the installation of the minimal Image
+Please refer to [NOOBS4IoT](https://github.com/steilerDev/NOOBS4IoT) for the installation of the minimal Image.
